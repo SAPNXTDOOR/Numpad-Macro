@@ -59,13 +59,6 @@ Download **SoundVolumeView** and place `SoundVolumeView.exe` inside the `audio` 
 
 The program reads keybindings from `config.txt` when it starts and dynamically assigns actions to numpad keys.
 
-Example behavior:
-
-| NumLock State | Behavior                  |
-| ------------- | ------------------------- |
-| ON            | Numpad functions normally |
-| OFF           | Numpad executes macros    |
-
 ---
 
 ## Configuration
